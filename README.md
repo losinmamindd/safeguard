@@ -59,5 +59,5 @@ Class-balanced sampling made the biggest difference: the smaller YOLOv8m model, 
 
 ## Author
 
-**losinmamindd** — Computer Engineering student, Bilecik Şeyh Edebali University
+**Zehra Menekşe** — Computer Engineering student, Bilecik Şeyh Edebali University
 Advisor: Dr. Öğr. Üyesi Gizem Ataç Kale
